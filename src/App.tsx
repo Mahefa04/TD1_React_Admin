@@ -3,6 +3,7 @@ import { EmployeeList } from './employees/EmployeeList';
 import { EmployeeCreate } from './employees/EmployeeCreate';
 import { EmployeeEdit } from './employees/EmployeeEdit';
 import { EmployeeShow } from './employees/EmployeeShow';
+import { InternList } from './intern/InternList';
 import  dataProvider  from './dataProvider';
 
 const App = () => (
@@ -13,6 +14,10 @@ const App = () => (
       create={EmployeeCreate}
       edit={EmployeeEdit}
       show={EmployeeShow}
+    />
+    <Resource
+      name="intern"
+      list={InternList}
     />
   </Admin>
 );

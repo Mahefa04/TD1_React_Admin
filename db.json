@@ -62,6 +62,53 @@
       "department": "Informatique",
       "salaire": 2000,
       "id": 8
+    },
+    {
+      "active": true,
+      "firstname": "Rakoto",
+      "lastname": "Beha",
+      "email": "rakotbe",
+      "department": "Informatique",
+      "salaire": 4000,
+      "id": 9
+    }
+  ],
+
+  "interns": [
+    {
+      "id": 1,
+      "firstname": "John",
+      "lastname": "Doe",
+      "email": "johndoe@gmail.com",
+      "managerId": 1
+    },
+    {
+      "id": 2,
+      "firstname": "Jane",
+      "lastname": "Smith",
+      "email": "janesmith@gmail.com",
+      "managerId": 2
+    },
+    {
+      "id":3,
+      "firstname": "Tom",
+      "lastname": "Brown",
+      "email": "Tom@mail.com",
+      "managerId": 4
+    },
+    {
+      "id":4,
+      "firstname":"Alice",
+      "lastname":"Smith",
+      "email":"Alice@mail.com",
+      "managerId": 4
+    },
+    {
+      "id": 5,
+      "firstname": "Bob",
+      "lastname": "Johnson",
+      "email": "bobJonshon@mail.com",
+      "managerId": 5
     }
   ]
 }
